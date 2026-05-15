@@ -1,0 +1,32 @@
+.page-header {
+  padding: var(--space-8) 0 var(--space-6);
+  background-color: var(--color-bg-primary);
+  border-bottom: 1px solid var(--color-border);
+  margin-bottom: var(--space-8);
+}
+
+.breadcrumbs {
+  margin-bottom: var(--space-2);
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.breadcrumbs .active {
+  color: var(--color-text-primary);
+  font-weight: 500;
+}
+
+.breadcrumbs .separator {
+  color: var(--color-text-tertiary);
+}
+
+.page-title {
+  font-size: var(--font-size-3xl);
+  margin-bottom: var(--space-2);
+}
+
+.page-subtitle {
+  font-size: var(--font-size-lg);
+  max-width: 800px;
+}

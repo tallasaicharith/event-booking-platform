@@ -1,0 +1,4 @@
+@import './styles/variables.css';
+@import './styles/global.css';
+
+/* Remove default App.css styles by importing our own structure */

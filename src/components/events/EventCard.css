@@ -1,0 +1,129 @@
+.event-card {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-bg-secondary);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  transition: transform 0.2s, box-shadow 0.2s;
+  height: 100%;
+}
+
+.event-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+
+.event-card.list {
+  flex-direction: row;
+}
+
+.event-image-container {
+  position: relative;
+  width: 100%;
+  padding-top: 56.25%; /* 16:9 Aspect Ratio */
+  overflow: hidden;
+  background-color: var(--color-bg-tertiary);
+}
+
+.event-card.list .event-image-container {
+  width: 300px;
+  padding-top: 0;
+  flex-shrink: 0;
+}
+
+.event-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.event-card.list .event-image {
+  position: relative;
+  height: 100%;
+}
+
+.event-badges {
+  position: absolute;
+  top: var(--space-2);
+  left: var(--space-2);
+  display: flex;
+  gap: var(--space-2);
+  z-index: 10;
+}
+
+.event-details {
+  padding: var(--space-4);
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.event-title {
+  font-size: var(--font-size-lg);
+  margin-bottom: var(--space-3);
+  line-height: 1.3;
+}
+
+.event-meta {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  margin-bottom: var(--space-4);
+}
+
+.event-card.list .event-meta {
+  flex-direction: row;
+  gap: var(--space-4);
+}
+
+.meta-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.event-description {
+  margin-bottom: var(--space-4);
+}
+
+.event-footer {
+  margin-top: auto;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--color-border);
+}
+
+.event-price-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.event-price {
+  font-size: var(--font-size-xl);
+  font-weight: 600;
+  color: var(--color-text-primary);
+}
+
+.text-error { color: var(--color-error); }
+.text-success { color: var(--color-success); }
+
+@media (max-width: 640px) {
+  .event-card.list {
+    flex-direction: column;
+  }
+  
+  .event-card.list .event-image-container {
+    width: 100%;
+    padding-top: 56.25%;
+  }
+  
+  .event-card.list .event-image {
+    position: absolute;
+  }
+}
