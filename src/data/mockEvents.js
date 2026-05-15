@@ -63,7 +63,7 @@ export const mockEvents = [
     id: "5",
     title: "Startup Pitch Night",
     category: "Business",
-    image: "https://images.unsplash.com/photo-1556761175-5973dc0f32d7?auto=format&fit=crop&q=80&w=800",
+    image: "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&q=80&w=800",
     date: "2026-06-25",
     time: "06:30 PM",
     city: "London",
