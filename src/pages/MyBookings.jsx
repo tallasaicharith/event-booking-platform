@@ -1,4 +1,5 @@
 import React from 'react';
+import { useNavigate } from 'react-router-dom';
 import PageHeader from '../components/common/PageHeader';
 import BookingCard from '../components/booking/BookingCard';
 import EmptyState from '../components/common/EmptyState';
@@ -7,6 +8,7 @@ import { FiShoppingBag } from 'react-icons/fi';
 
 const MyBookings = () => {
   const { bookings, cancelBooking } = useBooking();
+  const navigate = useNavigate();
 
   // Sort bookings so newest are first
   const sortedBookings = [...bookings].sort((a, b) => 
@@ -28,7 +30,7 @@ const MyBookings = () => {
             title="No bookings yet" 
             message="You haven't booked any events yet. Explore our events and find something you love."
             actionText="Explore Events"
-            onAction={() => window.location.href = '/events'}
+            onAction={() => navigate('/events')}
           />
         ) : (
           <div style={{ maxWidth: '800px', margin: '0 auto' }}>

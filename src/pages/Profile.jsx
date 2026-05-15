@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import { useAuth } from '../hooks/useAuth';
 import { useBooking } from '../hooks/useBooking';
 import PageHeader from '../components/common/PageHeader';
@@ -71,8 +72,8 @@ const Profile = () => {
             <div className="card" style={{ padding: '2rem' }}>
               <h3 className="text-lg" style={{ marginBottom: '1.5rem' }}>Quick Actions</h3>
               <div style={{ display: 'flex', gap: '1rem' }}>
-                <a href="/events" className="btn btn-primary">Browse Events</a>
-                <a href="/bookings" className="btn btn-secondary">View My Bookings</a>
+                <Link to="/events" className="btn btn-primary">Browse Events</Link>
+                <Link to="/bookings" className="btn btn-secondary">View My Bookings</Link>
               </div>
             </div>
           </div>
